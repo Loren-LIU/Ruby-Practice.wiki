@@ -40,7 +40,15 @@ Welcome to the Ruby-Practice wiki!
 `address = {:name => "高桥", :pinyin => "gaoqiao", :postal => "1234567"}`  
 将符号当作键来使用时，程序还可以像下面这么写:  
 `address = {name: "高桥", pinyin: "gaoqiao", postal: "1234567"}`
+![创建散列](https://github.com/Loren-LIU/Ruby-Practice/blob/master/%E5%88%9B%E5%BB%BA%E6%95%A3%E5%88%97.png)
 ### 2.2.3 散列的使用
+**模式与匹配**
+> 判断字符串是否适用于某模式的过程称 为匹配，如果字符串适用于该模式则称为匹配成功
 
-
+创建**正则表达式对象**的语法如下：  
+`/模式/`  
+例如：我们希望匹配`Ruby`字符串的**正则表达式**为：  
+`/Ruby/`  
+我们用运算符`=~` 来匹配正则表达式和字符串，它与判断是否为同一个对象时用到的 `==` 有点像。
+> 正则表达式右边的 / 后面加上 i 表示不区分大小写匹配。
 
