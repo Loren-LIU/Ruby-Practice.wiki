@@ -23,6 +23,13 @@ Welcome to the Ruby-Practice wiki!
 > 散列（hash）也是一个程序里常用到的容器。
 散列是键值对（key-value pair）的一种数据结构。在是以字符串或者符号（Symbol）作为键，来保存相应的对象；  
 
+![散列](https://github.com/Loren-LIU/Ruby-Practice/blob/Ruby-patch-1/%E6%95%A3%E5%88%97.png)  
+### 正则表达式（regular expression）
+> 在Ruby 中处理字符串时，我们常常用到正则表达式，使用正则表达式，可以非常简单的实现：
+* 将字符串与模式（pattern）相匹配
+* 使用模式分割字符串  
+正是在正则表达式的帮助下，字符串处理变成了一个 Ruby 非常擅长的领域。
+
 
 
 
