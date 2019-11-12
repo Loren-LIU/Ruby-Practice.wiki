@@ -1,3 +1,23 @@
 Welcome to the Ruby-Practice wiki!
+* 第二章 便利的对象
+#+BEGIN_QUOTE
+在数组元素对象还未确定的情况下，我们可以用[] 表示一个空数组对象；
+#+END_QUOTE 
+=names = [] #创建一个空数组对象=
+#+BEGIN_QUOTE
+在保存对象时，如果指定了数组中不存在的索引值时，则数组的大小会随之而改变。Ruby 数组的大小是按实际情况自动调整的，即动态数组；
+#+END_QUOTE
+*** 数组的元素
+#+BEGIN_QUOTE
+Ruby 数组还支持多种不同对象的混合保存
+#+END_QUOTE
+*** 数组的大小
+=array.size=
+*** 数组的循环
+=each= 方法的语法如下：
+hello  
+hello  
 
-names = [] #创建一个空数组对象
+
+
+
