@@ -1,7 +1,8 @@
 Welcome to the Ruby-Practice wiki!
 
-# 第二章 便利的对象
 ***
+* 数组(array)
+* 散列(hash)
 ## 数组
 ### 数组对象
 > 在数组元素对象还未确定的情况下，我们可以用[] 表示一个空数组对象；
